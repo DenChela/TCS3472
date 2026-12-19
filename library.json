@@ -1,0 +1,19 @@
+{
+    "name": "TCS3472",
+    "version": "1.0.0",
+    "description": "Драйвер датчика цвета TCS3472 с детерминированным окном интеграции: рестарт цикла через AEN, аппаратное прерывание INT на каждый завершённый замер, сон аналогового блока между измерениями. Режимы с INT и без INT.",
+    "keywords": "color, sensor, tcs3472, tcs34725, i2c, interrupt, rgbc",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/DenChela/TCS3472.git"
+    },
+    "authors": [
+        {
+            "name": "DenChela"
+        }
+    ],
+    "license": "MIT",
+    "frameworks": "arduino",
+    "platforms": "*",
+    "headers": "TCS3472.h"
+}
